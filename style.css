@@ -1,0 +1,194 @@
+* {
+    margin: 5px;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: fixed;
+    top: 0; left: 0; right: 0;
+    width: 100%;
+    background-color: rgba(245, 127, 9, 0.354);
+    padding: 10px 20px;
+    z-index: 1000;
+}
+
+header p {
+    font-weight: bolder;
+    color: blue;
+    font-size: 15px;
+    line-height: 15px;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+nav li {
+    margin-left: 30px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+}
+
+nav a:hover {
+    color: blue;
+}
+
+/* MAIN */
+.main {
+    min-height: 70vh;
+    padding: 80px 20px 20px;
+}
+
+.all {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.text {
+    flex: 1;
+    min-width: 300px;
+}
+
+.text h1 {
+    font-size: 70px;
+    font-weight: bold;
+    color: rgb(5, 5, 145);
+    line-height: 1em;
+}
+
+button {
+    margin-top: 20px;
+    background-color: white;
+    color: orangered;
+    padding: 10px 15px;
+    border: 2px solid orangered;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: orangered;
+    color: white;
+}
+
+/* OFFER */
+.page {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+}
+
+.offer {
+    flex: 1;
+    min-width: 300px;
+    padding: 20px;
+}
+
+.offer h4 {
+    color: orangered;
+    font-size: 20px;
+    margin-bottom: 10px;
+}
+
+.offer h1 {
+    font-size: 50px;
+}
+
+/* WHY US LIST */
+.third {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.list ol {
+    list-style-type: square;
+    padding-left: 20px;
+}
+
+.list li {
+    margin: 10px 0;
+}
+
+/* VIDEO */
+.video-background {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+}
+
+.video-background video {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+
+/* CONTACT */
+.comain {
+    background-color: rgb(5, 5, 145);
+    color: white;
+    border-radius: 50px 60px 0 0;
+    padding: 30px 20px;
+}
+
+.last {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+}
+
+/* FOOTER */
+footer {
+    background-color: orangered;
+    color: white;
+    text-align: center;
+    padding: 1rem 0;
+}
+
+/* BACK TO TOP */
+#backToTop {
+    display: none;
+    position: fixed;
+    bottom: 20px; right: 30px;
+    background-color: orangered;
+    color: white;
+    border: none;
+    padding: 10px 15px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+/* TESTIMONIALS */
+.testimonials-carousel {
+    text-align: center;
+    padding: 20px;
+}
+.testimonial { display: none; }
+.testimonial.active { display: block; }
+
+/* RESPONSIVENESS */
+@media (max-width: 768px) {
+    .text h1 { font-size: 45px; }
+    .offer h1 { font-size: 35px; }
+    nav ul { flex-direction: column; align-items: center; }
+}
+
+@media (max-width: 480px) {
+    header p { font-size: 12px; text-align: center; }
+    .text h1 { font-size: 30px; }
+}
